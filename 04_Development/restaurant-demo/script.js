@@ -232,9 +232,13 @@ function renderMenu() {
   getElement("menu").innerHTML = visibleItems
     .map(item => `
       <article class="item">
-        <div class="food-art" aria-hidden="true">
-          ${item.emoji}
-        </div>
+        <div class="food-art">
+  <img
+    src="images/${item.id}.jpg"
+    alt="${item.name}"
+    loading="lazy"
+  />
+</div>
 
         <div class="item-body">
           <h3>${item.name}</h3>
