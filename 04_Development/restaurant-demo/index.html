@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Cedar & Stone | Order at Your Table</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header class="top">
+      <div class="top-inner">
+        <div class="brand">Tap<span>Bridge</span></div>
+        <div class="demo-tag">RESTAURANT ORDERING DEMO</div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Freshly prepared · Casual dining</div>
+          <h1>Cedar &amp; Stone</h1>
+          <p>Comforting Indian favourites, made fresh to order.</p>
+        </div>
+
+        <div class="table-pill">
+          Your table: <span id="tableLabel">04</span>
+        </div>
+      </section>
+
+      <div class="layout">
+        <section>
+          <div class="tools" id="categories"></div>
+          <div class="menu" id="menu"></div>
+        </section>
+
+        <aside class="cart">
+          <h2>Your order</h2>
+          <div class="cart-sub">
+            Review your items before sending
+          </div>
+
+          <div class="cart-list" id="cart"></div>
+
+          <div class="totals">
+            <div class="total-line">
+              <span>Subtotal</span>
+              <span id="subtotal">₹0</span>
+            </div>
+
+            <div class="total-line">
+              <span>Taxes</span>
+              <span>Included</span>
+            </div>
+
+            <div class="total-line grand">
+              <span>Total</span>
+              <span id="total">₹0</span>
+            </div>
+          </div>
+
+          <button class="checkout" id="checkout">
+            Review WhatsApp order
+          </button>
+
+          <p class="hint">Demo only. No payment is collected.</p>
+
+          <details class="setup">
+            <summary>Demo setup</summary>
+
+            <label for="table">Table number</label>
+            <input id="table" value="04" maxlength="8" />
+
+            <label for="phone">Restaurant WhatsApp number</label>
+            <input
+              id="phone"
+              placeholder="Country code + number, digits only"
+              inputmode="numeric"
+            />
+
+            <p class="hint">
+              Enter a test number to try the WhatsApp handoff.
+              The page will not send anything automatically.
+            </p>
+          </details>
+        </aside>
+      </div>
+
+      <footer>
+        <span>Cedar &amp; Stone</span>
+        <span>Ordering demo powered by TapBridge</span>
+      </footer>
+    </main>
+
+    <div class="modal-back" id="modal">
+      <div
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <h2 id="modalTitle">Review your order</h2>
+        <p>Check your order details before continuing to WhatsApp.</p>
+
+        <div class="order-text" id="orderText"></div>
+
+        <div class="modal-actions">
+          <button class="secondary" id="closeModal">Back</button>
+          <button class="primary" id="sendWhatsApp">
+            Open WhatsApp
+          </button>
+        </div>
+
+        <p class="hint" id="modalHint"></p>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </body>
+</html>
