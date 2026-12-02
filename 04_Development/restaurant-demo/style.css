@@ -45,12 +45,18 @@ button {
 }
 
 .top-inner {
-  max-width: 1100px;
+  max-width: 1400px;
   margin: auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+}
+
+main {
+  max-width: 1400px;
+  margin: 20px auto;
+  padding: 0 12px 40px;
 }
 
 .brand {
@@ -69,12 +75,6 @@ button {
   border: 1px solid #657564;
   border-radius: 999px;
   padding: 5px 10px;
-}
-
-main {
-  max-width: 1100px;
-  margin: 28px auto;
-  padding: 0 18px 50px;
 }
 
 .hero {
